@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paycyl-hq.github.io/tonvyn-support/sitemap.xml
